@@ -1,0 +1,57 @@
+.char {
+  position: relative;
+  display: inline-block;
+}
+
+.square__box {
+    position: absolute;
+    top: -0.5px;
+    left: 7px;
+    width: calc(100% - 14px);
+    height: calc(100% - 10.5px);
+    display: block;
+    pointer-events: none;
+}
+
+.square__box__line {
+  position: absolute;
+  background: red;
+}
+
+/* horizontal lines */
+.square__box__line--top {
+    transform-origin: left top;
+}
+.square__box__line--bottom {
+    transform-origin: right bottom;
+}
+.square__box__line--top,
+.square__box__line--middle,
+.square__box__line--bottom {
+  width: 100%;
+  height: 22px;
+  left: 0;
+}
+
+.square__box__line--top { top: 0; }
+.square__box__line--middle { top: 50%; transform: translateY(-50%); }
+.square__box__line--bottom { bottom: 0px; }
+
+/* vertical lines */
+.square__box__line--upper-vertical,
+.square__box__line--lower-vertical {
+  width: 23px;
+  height: 50%;
+}
+
+/* left vertical */
+.square__box__line--upper-vertical {
+  left: 0;
+  top: 0;
+}
+
+/* right vertical */
+.square__box__line--lower-vertical {
+  right: 0;
+  bottom: 0;
+}

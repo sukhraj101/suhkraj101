@@ -1,0 +1,10 @@
+@font-face {
+    font-family: 'SquareFont';
+    src: local('SquareFont'),
+        url('SquareFont.woff2') format('woff2'),
+        url('SquareFont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

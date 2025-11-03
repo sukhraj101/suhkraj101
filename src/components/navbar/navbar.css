@@ -1,0 +1,17 @@
+header {
+    padding: 20px 0;
+}
+.nav {
+    display: flex;
+    justify-content: space-between;
+}
+.nav ul {
+    display: flex;
+    gap: 1.25rem;
+    list-style-type: none;
+}
+.nav ul li a {
+    font-size: 14px;
+    color: #ffffff;
+    text-decoration: none;
+}
